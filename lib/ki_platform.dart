@@ -1,5 +1,4 @@
-/// A Calculator.
-class Calculator {
-  /// Returns [value] plus 1.
-  int addOne(int value) => value + 1;
-}
+export 'package:ki_platform/src/device/device.dart';
+export 'package:ki_platform/src/device_widget.dart';
+export 'package:ki_platform/src/platform/platform.dart';
+export 'package:ki_platform/src/platform_widget.dart';
